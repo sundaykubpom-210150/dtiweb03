@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Attribute Selector -> [attribute] */
+        [type="text"]{
+            background-color: blanchedalmond;
+        }
+        [type="submit"]{
+            background-color: green;
+        }
+        [type="reset"]{
+            background-color: red;
+            padding: 5px;
+        }
+
+        [placeholder]{
+            font-weight: bold;
+        }
+
+        /* Pseudo-class Selector */
+        input::placeholder{
+            color: red;
+        }
+
+        /* Pseudo  Class Slector */
+        a:hover{
+            color: red;
+            font-size: 2rem; /* 32px (1rem = 16 px) */
+        }
+    </style>
+</head>
+<body>
+    <h1>Test 10</h1>
+    <a href="https://www.sanook.com">SANOOK</a>
+    <form action="" method="">
+        <label for="fname">ชื่อ: </label>
+        <input type="text" name="fname" id="" placeholder="ภาษาไทยเท่านั้น">
+        <br><br>
+        <label for="lname">นามสกุล: </label>
+        <input type="text" name="lname" id="" placeholder="ภาษาอังกฤษเท่านั้น">
+        <br><br>
+        <label for="uname">ชื่อผู้ใช้: </label>
+        <input type="text" name="uname" id="">
+        <br><br>
+        <label for="pword">รหัสผ่าน: </label>
+        <input type="password" name="pword" id="">
+        <br><br>
+        <input type="submit" value="สมัครสมาชิก">
+        <input type="reset" value="ยกเลิก">
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+#dti-01 {
+    text-align: center;
+    color: blue;
+}
+#dti-02 {
+    text-align: center;
+    color: red;
+}
+ strong {
+            text-align: center;
+            display: block;
+            color: purple;
+        }
